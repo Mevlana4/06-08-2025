@@ -1,0 +1,26 @@
+//Object Class
+public class Friend {
+    //property class
+    String nmLengkap;
+    String sekolah;
+    char jk;
+    int umur;
+
+    //constructor
+    public Friend (String n, String s, int u, char j) {
+        nmLengkap = n;
+        sekolah = s;
+        umur = u;
+        jk = j;
+    } 
+    
+    //getter
+    //setter
+    //method
+    public void cetak() {
+        System.out.println(nmLengkap);
+        System.out.println(sekolah);
+        System.out.println("Jenis Kelamin " + jk);
+        System.out.println(umur + " tahun");
+    }
+}
